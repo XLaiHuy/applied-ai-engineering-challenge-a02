@@ -1,0 +1,79 @@
+[
+  {
+    "id": "B_440000",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 470000
+  },
+  {
+    "id": "B_440001",
+    "automatic_discount": 44000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 426001
+  },
+  {
+    "id": "B_750000",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 705000
+  },
+  {
+    "id": "B_750010",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 705010
+  },
+  {
+    "id": "B_959999",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 914999
+  },
+  {
+    "id": "B_960000",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 885000
+  },
+  {
+    "id": "B_MAX",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 999925000
+  },
+  {
+    "id": "ERR_BOOL",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "ERR_FLOAT",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "ERR_STR",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "ERR_NULL",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "ERR_NEG",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "ERR_OVER",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "ERR_MISSING",
+    "error": "INVALID_INPUT"
+  }
+]

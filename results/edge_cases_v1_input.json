@@ -1,0 +1,16 @@
+[
+  {"id": "B_440000", "subtotal": 440000, "shipping": 30000},
+  {"id": "B_440001", "subtotal": 440001, "shipping": 30000},
+  {"id": "B_750000", "subtotal": 750000, "shipping": 30000},
+  {"id": "B_750010", "subtotal": 750010, "shipping": 30000},
+  {"id": "B_959999", "subtotal": 959999, "shipping": 30000},
+  {"id": "B_960000", "subtotal": 960000, "shipping": 30000},
+  {"id": "B_MAX", "subtotal": 1000000000, "shipping": 1000000000, "extra_field": "ignored"},
+  {"id": "ERR_BOOL", "subtotal": true, "shipping": 30000},
+  {"id": "ERR_FLOAT", "subtotal": 500000.0, "shipping": 30000},
+  {"id": "ERR_STR", "subtotal": "500000", "shipping": 30000},
+  {"id": "ERR_NULL", "subtotal": null, "shipping": 30000},
+  {"id": "ERR_NEG", "subtotal": -1, "shipping": 30000},
+  {"id": "ERR_OVER", "subtotal": 1000000001, "shipping": 30000},
+  {"id": "ERR_MISSING", "subtotal": 500000}
+]

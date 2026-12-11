@@ -1,0 +1,13 @@
+[
+  {"id": "V2_ELIG_0_FREESHIP", "subtotal": 1000000, "shipping": 30000, "eligible": 0},
+  {"id": "V2_ELIG_440000", "subtotal": 1000000, "shipping": 30000, "eligible": 440000},
+  {"id": "V2_ELIG_440001", "subtotal": 1000000, "shipping": 30000, "eligible": 440001},
+  {"id": "V2_ELIG_600000", "subtotal": 1000000, "shipping": 30000, "eligible": 600000},
+  {"id": "V2_ELIG_800000_CAP", "subtotal": 1000000, "shipping": 30000, "eligible": 800000},
+  {"id": "V2_SHIP_PAID_DISCOUNT", "subtotal": 959999, "shipping": 30000, "eligible": 750000, "note": "ignored"},
+  {"id": "V2_ERR_OVER_SUBTOTAL", "subtotal": 500000, "shipping": 30000, "eligible": 500001},
+  {"id": "V2_ERR_NEG_ELIG", "subtotal": 500000, "shipping": 30000, "eligible": -1},
+  {"id": "V2_ERR_MISSING_ELIG", "subtotal": 500000, "shipping": 30000},
+  {"id": "V2_ERR_BOOL_ELIG", "subtotal": 500000, "shipping": 30000, "eligible": false},
+  {"id": "V2_ERR_FLOAT_ELIG", "subtotal": 500000, "shipping": 30000, "eligible": 0.0}
+]

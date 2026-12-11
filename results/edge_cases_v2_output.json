@@ -1,0 +1,64 @@
+[
+  {
+    "id": "V2_ELIG_0_FREESHIP",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 1000000
+  },
+  {
+    "id": "V2_ELIG_440000",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 1000000
+  },
+  {
+    "id": "V2_ELIG_440001",
+    "automatic_discount": 44000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 956000
+  },
+  {
+    "id": "V2_ELIG_600000",
+    "automatic_discount": 60000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 940000
+  },
+  {
+    "id": "V2_ELIG_800000_CAP",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 925000
+  },
+  {
+    "id": "V2_SHIP_PAID_DISCOUNT",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 914999
+  },
+  {
+    "id": "V2_ERR_OVER_SUBTOTAL",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V2_ERR_NEG_ELIG",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V2_ERR_MISSING_ELIG",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V2_ERR_BOOL_ELIG",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "V2_ERR_FLOAT_ELIG",
+    "error": "INVALID_INPUT"
+  }
+]
